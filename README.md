@@ -4,7 +4,6 @@
 ![DRF](https://img.shields.io/badge/DRF-a30000?logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![License](https://img.shields.io/badge/license-unspecified-lightgrey)
 
 An HR management system built as a modular Django/DRF backend with a React SPA frontend. See `CONTEXT.md` for domain vocabulary and `docs/` for the full requirements/architecture/schema/API/IAM documentation set.
 
@@ -87,8 +86,4 @@ cd frontend && npm run lint && npx tsc --noEmit -p tsconfig.app.json && npx vite
 
 ## Contributing
 
-Contributions are welcome. Fork the repository, create a feature branch, and open a pull request describing your changes.
-
-## License
-
-No license specified.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branching, commit and pull request workflow.
