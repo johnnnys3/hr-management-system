@@ -113,8 +113,11 @@ services:
 
   # One-shot: creates the private bucket and exits. MinIO does not do this
   # itself; the bucket must exist before Django's storage backend can use it.
+  # Uses the minio/minio image (which already ships `mc`, as the minio
+  # healthcheck relies on) instead of minio/mc, whose Docker Hub image can no
+  # longer be pulled ("pull access denied").
   minio-init:
-    image: minio/mc:latest
+    image: minio/minio:latest
     depends_on:
       minio:
         condition: service_healthy
